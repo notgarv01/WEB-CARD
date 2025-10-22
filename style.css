@@ -181,3 +181,39 @@ body {
     font-size: 20px;
   }
 }
+/* 🎯 Make Carousel Buttons Bolder & Visible */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.7); /* darker background */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background-size: 60%;
+  filter: invert(1) brightness(2); /* make arrow white & bright */
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+  filter: invert(0) brightness(0);
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+}
+
+/* Optional: Position arrows a bit more centrally */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 8%;
+}
+
+.carousel-control-prev {
+  left: 10px;
+}
+
+.carousel-control-next {
+  right: 10px;
+}
+
+
